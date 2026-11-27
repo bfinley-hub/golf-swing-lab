@@ -40,7 +40,16 @@ rounds of up to **5 attempts**. Nothing ships to Ben's phone and nothing costs m
   current best and note `SCORER CHANGE` in the row.
 - Report every round to Ben in one short message: baseline → best, attempts kept/rejected, and what's ready to ship.
 
-## Current baseline (2026-11-27)
-See the first rows of `SCOREBOARD.md`: stub "prior" (no vision) is the floor, and the stub wrist heuristic
-(tuned on dev only) is the bar the app's first `src/analysis` must beat. Reference ceiling: SwingNet 71.5–76.1% PCE
-(GolfDB paper and repo, a trained video model).
+## Current baseline (2026-11-27, commit d2b1efc)
+`main` has no `src/analysis` yet, so the baseline is the eval stub (`eval/src/stub/analysis.ts`):
+
+| impl | split-1 test PCE | face-on | DTL | real-time | slow-mo | MAE frames | tempo MAE / median | split-2 dev PCE |
+|---|---|---|---|---|---|---|---|---|
+| stub prior (no vision, floor) | 5.8 | 6.0 | 5.5 | 2.4 | 9.8 | 39.9 | 0.70 / 0.54 | n/a |
+| stub wrist heuristic (**bar to beat**) | **54.7** | 56.4 | 57.4 | 59.6 | 48.8 | 11.7 | 2.20 / 0.83 | 49.9 |
+
+Per event (wrist stub, split 1): address 21.4, toeUp 44.0, midBackswing 77.1, top 73.4, midDownswing 91.4,
+impact 79.7, midFollowThrough 37.7, finish 12.6. The weak spots are **address and finish** (the start and end of motion are
+ambiguous, and GolfDB's definitions are club-based), which also drives the poor tempo error: tempo needs an accurate address.
+Good first-round ideas: club/hands-based takeaway detection, view-specific logic, and using the lead wrist only.
+Reference ceiling: SwingNet 71.5–76.1% PCE (GolfDB paper and repo, a trained video model).
