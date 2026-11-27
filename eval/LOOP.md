@@ -46,7 +46,7 @@ rounds of up to **5 attempts**. Nothing ships to Ben's phone and nothing costs m
 | impl | split-1 test PCE | face-on | DTL | real-time | slow-mo | MAE frames | tempo MAE / median | split-2 dev PCE |
 |---|---|---|---|---|---|---|---|---|
 | stub prior (no vision, floor) | 5.8 | 6.0 | 5.5 | 2.4 | 9.8 | 39.9 | 0.70 / 0.54 | n/a |
-| stub wrist heuristic (**bar to beat**) | **54.7** | 56.4 | 57.4 | 59.6 | 48.8 | 11.7 | 2.20 / 0.83 | 49.9 |
+| stub wrist heuristic (**bar to beat**) | **54.7** | 56.4 | 57.4 | 59.6 | 48.8 | 11.5 | 2.20 / 0.83 | 49.9 |
 
 Per event (wrist stub, split 1): address 21.4, toeUp 44.0, midBackswing 77.1, top 73.4, midDownswing 91.4,
 impact 79.7, midFollowThrough 37.7, finish 12.6. The weak spots are **address and finish** (the start and end of motion are

@@ -12,4 +12,4 @@ Reference points: SwingNet (GolfDB paper baseline, a trained CNN-LSTM on raw vid
 | date (ET) | git sha | branch | analysis impl | set | PCE % | PCE face-on | PCE DTL | MAE frames | tempo MAE / median AE | hand-labeled metric MAE | note |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-11-27 18:35 ET | `d2b1efc` | eval | eval/src/stub (prior) | golfdb_split1_test n=350 | **5.8** | 6.0 | 5.5 | 39.94 | 0.70 / 0.54 | no labels yet | baseline floor: stub prior (fixed clip fractions, no vision) |
-| 2026-11-27 18:35 ET | `d2b1efc+dirty` | eval | eval/src/stub (wrist) | golfdb_split1_test n=350 | **54.7** | 56.4 | 57.4 | 11.47 | 2.20 / 0.83 | no labels yet | BASELINE: no src/analysis on main yet -> stub wrist heuristic (thresholds tuned on split 2 only) |
+| 2026-11-27 18:35 ET | `d2b1efc` | eval | eval/src/stub (wrist) | golfdb_split1_test n=350 | **54.7** | 56.4 | 57.4 | 11.47 | 2.20 / 0.83 | no labels yet | BASELINE: no src/analysis on main yet -> stub wrist heuristic (thresholds tuned on split 2 only) |

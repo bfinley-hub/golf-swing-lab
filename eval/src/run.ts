@@ -60,7 +60,7 @@ async function main() {
   }
   if (missingPose) console.warn(`WARNING: ${missingPose} clips have no cached poses (run: npm run poses)`);
   const agg = aggregate(scores);
-  const sha = git("rev-parse --short HEAD"), branch = git("rev-parse --abbrev-ref HEAD"), dirty = git("status --porcelain") ? "+dirty" : "";
+  const sha = git("rev-parse --short HEAD"), branch = git("rev-parse --abbrev-ref HEAD"), dirty = git("status --porcelain -- . :!eval/SCOREBOARD.md") ? "+dirty" : "";
   const date = new Date().toLocaleString("sv-SE", { timeZone: "America/New_York" }).slice(0, 16) + " ET";
 
   const out = { set: SET, poseModel: MODEL, impl: source, sha: sha + dirty, branch, date, elapsedMs: Date.now() - t0, note: NOTE, aggregate: agg, clips: scores };
