@@ -1,0 +1,22 @@
+{
+  "labeler": "initials",
+  "date": "2026-11-27",
+  "notes": "Hand-measured on frames from `npm run label-frames -- --pose` (GolfDB ground-truth event frames). Omit any metric you can't judge from that view. Angles in degrees, measured in the 2D image.",
+  "clips": [
+    {
+      "id": 275,
+      "view": "face-on",
+      "metrics": {
+        "tempoRatio": 3.1,
+        "headSwayPctShoulderWidth": 12.0,
+        "spineAngleChangeDeg": -3.0,
+        "leadElbowAngleTopDeg": 165.0
+      },
+      "how": {
+        "headSwayPctShoulderWidth": "nose x at top minus nose x at address, divided by shoulder width at address, x100 (+ = away from target for a right-hander filmed face-on)",
+        "spineAngleChangeDeg": "angle of the line mid-hip -> mid-shoulder vs image horizontal; top minus address",
+        "leadElbowAngleTopDeg": "interior angle shoulder-elbow-wrist of the lead arm at the top (180 = straight)"
+      }
+    }
+  ]
+}

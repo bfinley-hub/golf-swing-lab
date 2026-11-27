@@ -1,0 +1,9 @@
+node_modules/
+data/
+*.mp4
+*.mov
+*.webm
+*.pkl
+*.mat
+*.task
+results/

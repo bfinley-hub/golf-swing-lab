@@ -1,0 +1,18 @@
+{
+  "dataset": "ben",
+  "license": "Ben Finley's private clips. NEVER commit.",
+  "event_names": ["address", "toeUp", "midBackswing", "top", "midDownswing", "impact", "midFollowThrough", "finish"],
+  "clips": [
+    {
+      "id": "ben-2026-12-01-dtl-7i-01",
+      "view": "down-the-line",
+      "slow": true,
+      "club": "iron",
+      "video": "ben/clips/2026-12-01-dtl-7i-01.mp4",
+      "fps": 30,
+      "capture_fps": 240,
+      "frame_count": 900,
+      "events": { "address": 120, "toeUp": 260, "midBackswing": 300, "top": 410, "midDownswing": 470, "impact": 505, "midFollowThrough": 520, "finish": 700 }
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+ "note": "GolfDB split-1 test clips chosen for hand-labeled metric values (8 face-on + 8 down-the-line, real-time, distinct players, seed 7). Labels go in $GOLF_DATA/labels/metrics_labels.json.",
+ "clips": [
+  {
+   "id": 275,
+   "view": "face-on",
+   "club": "driver",
+   "player": "INBEE PARK"
+  },
+  {
+   "id": 909,
+   "view": "face-on",
+   "club": "driver",
+   "player": "KARINE ICHER"
+  },
+  {
+   "id": 256,
+   "view": "face-on",
+   "club": "driver",
+   "player": "LYDIA KO"
+  },
+  {
+   "id": 1217,
+   "view": "face-on",
+   "club": "driver",
+   "player": "HARRIS ENGLISH"
+  },
+  {
+   "id": 1030,
+   "view": "face-on",
+   "club": "driver",
+   "player": "AMELIA LEWIS"
+  },
+  {
+   "id": 1109,
+   "view": "face-on",
+   "club": "iron",
+   "player": "MINJEE LEE"
+  },
+  {
+   "id": 551,
+   "view": "face-on",
+   "club": "driver",
+   "player": "JENNY SHIN"
+  },
+  {
+   "id": 287,
+   "view": "face-on",
+   "club": "driver",
+   "player": "JIN YOUNG KO"
+  },
+  {
+   "id": 1394,
+   "view": "down-the-line",
+   "club": "iron",
+   "player": "ARIYA JUTANUGARN"
+  },
+  {
+   "id": 254,
+   "view": "down-the-line",
+   "club": "driver",
+   "player": "CINDY LACROSSE"
+  },
+  {
+   "id": 867,
+   "view": "down-the-line",
+   "club": "driver",
+   "player": "MORGAN PRESSEL"
+  },
+  {
+   "id": 568,
+   "view": "down-the-line",
+   "club": "hybrid",
+   "player": "SHANSHAN FENG"
+  },
+  {
+   "id": 1229,
+   "view": "down-the-line",
+   "club": "driver",
+   "player": "PADRAIG HARRINGTON"
+  },
+  {
+   "id": 452,
+   "view": "down-the-line",
+   "club": "driver",
+   "player": "LYDIA KO"
+  },
+  {
+   "id": 476,
+   "view": "down-the-line",
+   "club": "driver",
+   "player": "JANE PARK"
+  },
+  {
+   "id": 1172,
+   "view": "down-the-line",
+   "club": "driver",
+   "player": "BILLY HORSCHEL"
+  }
+ ]
+}

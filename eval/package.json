@@ -1,0 +1,22 @@
+{
+  "name": "golf-swing-lab-eval",
+  "private": true,
+  "type": "module",
+  "description": "Offline eval harness for golf-swing-lab analysis (GolfDB split-1 test set + Ben's clips)",
+  "scripts": {
+    "fetch": "bash scripts/fetch_golfdb.sh",
+    "prepare-data": "python3 scripts/prepare_golfdb.py",
+    "poses": "python3 scripts/extract_poses.py",
+    "eval": "python3 scripts/prepare_golfdb.py && python3 scripts/extract_poses.py && tsx src/run.ts",
+    "eval:only": "tsx src/run.ts",
+    "eval:prior": "ANALYSIS_USE_STUB=1 ANALYSIS_STUB=prior tsx src/run.ts",
+    "eval:stub": "ANALYSIS_USE_STUB=1 ANALYSIS_STUB=wrist tsx src/run.ts",
+    "label-frames": "python3 scripts/export_label_frames.py",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
