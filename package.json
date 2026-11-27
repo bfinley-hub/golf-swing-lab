@@ -1,0 +1,43 @@
+{
+  "name": "golf-swing-lab",
+  "version": "1.0.0",
+  "description": "On-device golf swing analysis PWA (MediaPipe pose, phase detection, metrics). Videos never leave your phone.",
+  "scripts": {
+    "assets": "node scripts/fetch-assets.mjs",
+    "predev": "npm run assets",
+    "dev": "vite",
+    "prebuild": "npm run assets",
+    "build": "tsc --noEmit -p tsconfig.json && vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bfinley-hub/golf-swing-lab.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/bfinley-hub/golf-swing-lab/issues"
+  },
+  "homepage": "https://github.com/bfinley-hub/golf-swing-lab#readme",
+  "dependencies": {
+    "@mediapipe/tasks-vision": "^1.2.3",
+    "idb-keyval": "^6.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "playwright": "^1.65.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0",
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "^5.1.2"
+  },
+  "private": true
+}

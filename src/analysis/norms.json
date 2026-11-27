@@ -1,0 +1,219 @@
+{
+  "version": 2,
+  "_doc": "Reference ranges for feedback, built from research/norms.json (eval branch, retrieved 2026-11-27). Ranges come from 3D motion capture or sensor studies of professionals; the app's own values are single-camera 2D estimates, so comparisons are indicative only. refType 'none' means no published norm maps to this app metric. A range is only judged when min/max are set and refType is not 'none'/'placeholder'.",
+  "metrics": {
+    "tempoRatio": {
+      "label": "Tempo (backswing : downswing)",
+      "unit": ":1",
+      "min": 2.5,
+      "max": 3.5,
+      "views": [
+        "face-on",
+        "down-the-line"
+      ],
+      "refType": "sensor-pro",
+      "population": "12 playing professionals (plus 13 teaching pros/good amateurs and 18 other golfers, all averaging ~3.0 but with wider spread)",
+      "method": "shaft-mounted accelerometers, ~250 Hz, 10-20 five-iron swings per golfer",
+      "source": "Grober & Cholewicki, 'Towards a Biomechanical Understanding of Tempo in the Golf Swing' (arXiv physics/0611291, 2006, unrefereed preprint)",
+      "url": "https://arxiv.org/abs/physics/0611291",
+      "note": "Pros' per-golfer means fall between 2.5 and 3.5, average near 3.0, read off Fig. 1 (no group mean/SD tables). What separated pros was low swing-to-swing variability, not the mean ratio."
+    },
+    "backswingSec": {
+      "label": "Backswing time",
+      "unit": "s",
+      "min": 0.7,
+      "max": 0.8,
+      "views": [
+        "face-on",
+        "down-the-line"
+      ],
+      "refType": "sensor-pro",
+      "population": "12 playing professionals",
+      "method": "shaft accelerometers ~250 Hz",
+      "source": "Grober & Cholewicki, 'Towards a Biomechanical Understanding of Tempo in the Golf Swing' (arXiv physics/0611291, 2006, unrefereed preprint)",
+      "url": "https://arxiv.org/abs/physics/0611291",
+      "note": "Pros' backswing durations cluster around 0.7-0.8 s (= 21-24 frames at 30 fps)."
+    },
+    "downswingSec": {
+      "label": "Downswing time",
+      "unit": "s",
+      "min": 0.2,
+      "max": 0.33,
+      "views": [
+        "face-on",
+        "down-the-line"
+      ],
+      "refType": "video-pro",
+      "population": "tour professionals",
+      "method": "frame counting at 30 fps",
+      "source": "Tour Tempo, 'What Your Swing Tempo Numbers Mean'",
+      "url": "https://tourtempo.com/blogs/tips/what-the-numbers-mean",
+      "note": "Tour Tempo's full-swing tempos 18/6 ... 30/10 = 6-10 downswing frames at 30 fps = 0.20-0.33 s. Grober reports one PGA Tour pro at 248+/-4 ms."
+    },
+    "shoulderTurnTopDeg": {
+      "label": "Shoulder turn at top",
+      "unit": "°",
+      "min": 92.0,
+      "max": 108.0,
+      "views": [
+        "face-on",
+        "down-the-line"
+      ],
+      "refType": "3d-mocap-pro",
+      "population": "25 PGA Tour professionals (male)",
+      "method": "optoelectronic 3D motion capture, 240 Hz; shoulder orientation at peak of backswing",
+      "source": "Zheng, Barrentine, Fleisig & Andrews, 'Swing Kinematics for Male and Female Pro Golfers', Int J Sports Med 2008;29:965-970",
+      "url": "https://doi.org/10.1055/s-2008-1038732",
+      "note": "Mean 100 +/- 8 deg (range = mean +/- 1 SD). LPGA (n=25): 109 +/- 7."
+    },
+    "hipTurnTopDeg": {
+      "label": "Hip turn at top",
+      "unit": "°",
+      "min": 35.0,
+      "max": 49.0,
+      "views": [
+        "face-on",
+        "down-the-line"
+      ],
+      "refType": "3d-mocap-pro",
+      "population": "25 PGA Tour professionals (male)",
+      "method": "optoelectronic 3D, 240 Hz; pelvis orientation at peak of backswing",
+      "source": "Zheng, Barrentine, Fleisig & Andrews, 'Swing Kinematics for Male and Female Pro Golfers', Int J Sports Med 2008;29:965-970",
+      "url": "https://doi.org/10.1055/s-2008-1038732",
+      "note": "Mean 42 +/- 7 deg (mean +/- 1 SD). LPGA: 49 +/- 8."
+    },
+    "xFactorTopDeg": {
+      "label": "X-factor at top",
+      "unit": "°",
+      "min": 52.0,
+      "max": 66.0,
+      "views": [
+        "face-on",
+        "down-the-line"
+      ],
+      "refType": "3d-mocap-pro",
+      "population": "25 PGA Tour professionals (male)",
+      "method": "optoelectronic 3D, 240 Hz; trunk rotation (shoulder vs pelvis vector, transverse plane) at peak of backswing",
+      "source": "Zheng, Barrentine, Fleisig & Andrews, 'Swing Kinematics for Male and Female Pro Golfers', Int J Sports Med 2008;29:965-970",
+      "url": "https://doi.org/10.1055/s-2008-1038732",
+      "note": "Mean 59 +/- 7 deg (mean +/- 1 SD); LPGA 59 +/- 9. Zheng 2008 pro-vs-amateur study: pros 60 +/- 7 (largest of 4 skill groups)."
+    },
+    "headSwayTopPct": {
+      "label": "Head sway at top",
+      "unit": "% torso",
+      "min": null,
+      "max": null,
+      "views": [
+        "face-on",
+        "down-the-line"
+      ],
+      "refType": "none",
+      "source": "none - no published norm for this app metric",
+      "note": "Published head-movement data is in cm from 3D capture; the app measures % of torso length in 2D, so no comparable norm."
+    },
+    "headSwayImpactPct": {
+      "label": "Head sway at impact",
+      "unit": "% torso",
+      "min": null,
+      "max": null,
+      "views": [
+        "face-on",
+        "down-the-line"
+      ],
+      "refType": "none",
+      "source": "none - no published norm for this app metric",
+      "note": "Published head-movement data is in cm from 3D capture; the app measures % of torso length in 2D, so no comparable norm."
+    },
+    "headLiftImpactPct": {
+      "label": "Head lift at impact",
+      "unit": "% torso",
+      "min": null,
+      "max": null,
+      "views": [
+        "face-on",
+        "down-the-line"
+      ],
+      "refType": "none",
+      "source": "none - no published norm for this app metric",
+      "note": "Published head-movement data is in cm from 3D capture; the app measures % of torso length in 2D, so no comparable norm."
+    },
+    "headMaxMovePct": {
+      "label": "Max head movement",
+      "unit": "% torso",
+      "min": null,
+      "max": null,
+      "views": [
+        "face-on",
+        "down-the-line"
+      ],
+      "refType": "none",
+      "source": "none - no published norm for this app metric",
+      "note": "Published head-movement data is in cm from 3D capture; the app measures % of torso length in 2D, so no comparable norm."
+    },
+    "hipTurnImpactDeg": {
+      "label": "Hips open at impact",
+      "unit": "°",
+      "min": null,
+      "max": null,
+      "views": [
+        "face-on",
+        "down-the-line"
+      ],
+      "refType": "none",
+      "source": "none - no published norm for this app metric",
+      "note": "No feedback-grade norm in research/norms.json."
+    },
+    "spineAngleAddressDeg": {
+      "label": "Spine angle at address",
+      "unit": "°",
+      "min": null,
+      "max": null,
+      "views": [
+        "face-on",
+        "down-the-line"
+      ],
+      "refType": "none",
+      "source": "none - no published norm for this app metric",
+      "note": "3D trunk forward-tilt norms exist (Zheng 2008) but are not comparable to this 2D angle; not used for feedback."
+    },
+    "spineAngleChangeDeg": {
+      "label": "Spine angle change (address→impact)",
+      "unit": "°",
+      "min": null,
+      "max": null,
+      "views": [
+        "face-on",
+        "down-the-line"
+      ],
+      "refType": "none",
+      "source": "none - no published norm for this app metric",
+      "note": "No published norm for spine-angle change."
+    },
+    "leadArmAngleTopDeg": {
+      "label": "Lead arm angle at top",
+      "unit": "°",
+      "min": null,
+      "max": null,
+      "views": [
+        "face-on",
+        "down-the-line"
+      ],
+      "refType": "none",
+      "source": "none - no published norm for this app metric",
+      "note": "No published norm for a 2D lead-arm angle."
+    },
+    "leadElbowTopDeg": {
+      "label": "Lead elbow at top",
+      "unit": "°",
+      "min": null,
+      "max": null,
+      "views": [
+        "face-on",
+        "down-the-line"
+      ],
+      "refType": "none",
+      "source": "none - no published norm for this app metric",
+      "note": "Zheng 2008 lead-elbow flexion is 3D and flagged not for feedback."
+    }
+  }
+}
